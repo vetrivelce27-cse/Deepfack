@@ -200,9 +200,6 @@ Set-Location ..
 ## Ownership and acknowledgements
 
 - **Current repository:** [`vetrivelce27-cse/Deepfack`](https://github.com/vetrivelce27-cse/Deepfack)
-- **Original project owner and author:** [Abhijit Jadhav (@abhijitjadhav1998)](https://github.com/abhijitjadhav1998)
-- **Original project maintainer contributor:** [Vishwesh Thonte (@vthonte)](https://github.com/vthonte)
-
-The current repository is a fork of the original project. See the repository's
+- of the original project. See the repository's
 [`LICENSE`](./LICENSE) and the model-provider pages for their respective
 licenses and terms.
