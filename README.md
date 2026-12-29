@@ -1,4 +1,6 @@
-# Deepfake Detection using Deep Learning
+# Deepfack
+
+## Deepfake Detection using Deep Learning
 
 This repository contains a Django application for estimating whether uploaded
 images or videos contain real or synthetic media. Video predictions use a
@@ -57,8 +59,8 @@ the results page reports which estimates were produced.
 If you have not cloned the repository yet:
 
 ```powershell
-git clone https://github.com/kumaraveldharmalingam11cs27-prog/deep.git
-Set-Location ".\deep"
+git clone https://github.com/vetrivelce27-cse/Deepfack.git
+Set-Location ".\Deepfack"
 ```
 
 For an existing checkout, just navigate to its root folder. Then enter the
@@ -197,7 +199,7 @@ Set-Location ..
 
 ## Ownership and acknowledgements
 
-- **Current repository:** [`kumaraveldharmalingam11cs27-prog/deep`](https://github.com/kumaraveldharmalingam11cs27-prog/deep)
+- **Current repository:** [`vetrivelce27-cse/Deepfack`](https://github.com/vetrivelce27-cse/Deepfack)
 - **Original project owner and author:** [Abhijit Jadhav (@abhijitjadhav1998)](https://github.com/abhijitjadhav1998)
 - **Original project maintainer contributor:** [Vishwesh Thonte (@vthonte)](https://github.com/vthonte)
 
